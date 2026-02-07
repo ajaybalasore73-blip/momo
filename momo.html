@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+<title>for u MOMO ❤️ </title>
+<style>
+body
+{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ background-color: #fff0f3;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+text-align: center;
+}
+.container
+{
+background: white;
+padding: 3rem;
+border-radius: 20px;
+box-shadow: 0 10px 25pxrgba(0,0,0,0.1);
+}
+h1{ color: #ff4d6d; margin-bottom: 2rem; }
+.btn-group { display: flex; gap: 20px; justify-content: center; }
+bottom
+{
+padding: 12px 25px;
+font-size: 1.1rem;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+transition: transform 0.2s, background-color 0.2s;
+}
+#yesBtn{ background-color: #ff4d6d; color: white; font-weight: bold;}
+#yesBtn:hover { transform: scale(1.1); background-color: #ff758f; }
+#noBtn{ background-color: #ced4da; color: #495057; }
+#noBtn:hover { background-color: #abd5bd;}
+.celebration{ display: none;}
+.celebration h1 { font-size: 3rem; animation: heartBeat 1.2s infinite;}
+@keyframes heartbeat 
+{ 0% { transform: scale(1);}
+50% {transform: scale(1.1);}
+100% {transform: scale(1);}
+ }
+</style>
+</head>
+<body>
+<div class="container" id="mainContainer">
+<h1 id="questionText">Will u be my Valentine❤️  ? </h1>
+<div class="btn-group" id="buttonGroup">
+<button id="yesBtn" onclick="celebrate()">Yes</button>
+<button id="noBtn" onclick="handleNo()">No</button>
+</div>
+</div>
+<div class="container celebration" id="celebContainer">
+<h1>YAYaaaa! ❤️🌹✨ </h1>
+<p>I knew you'd say YES! Can't wait! </p>
+</div>
+<script>
+let clickCount=0;
+function handleNo() 
+{
+clickCount++;
+const question = document.getElementById('questionText');
+const noBtn = document.getElementById('noBtn');
+const yesBtn = document.getElementById('yesBtn');
+
+if(clickCount === 1)
+{
+question.innerText= "Are U sure?🥺 ";
+noBtn.innerText= Are u sure?;
+yesBtn.style.transform= "scale(1.2)";
+}
+else if (clickCount===2)
+{
+question.innerText="Wait... really?😭 Think about it!":
+noBtn.innerText="Really?";
+yesBtn.Style.transform="scale(1.4)";
+}
+else{
+question.innerText="Plz? Just click yes!🎀 ";
+noBtn.style.display='none';
+yesBtn.style.transform="scale(1.6)";
+}
+}
+ function celebrate() {
+document.getElementById('mainContainer').style.display='none';
+document.getElementById('celebContainer').style.display='block';
+document.body.style.backgroundColor= "#ffccd5";
+}
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
